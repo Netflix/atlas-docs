@@ -45,6 +45,33 @@ public class FooTest {
 }
 ```
 
+## Checking Tags
+
+For a tagged meter, inspect the registered timer and assert the tag values. The
+lookup should fail if the timer was not registered, so the assertions cannot
+pass without running.
+
+```java
+void doSomething(Registry registry) {
+  registry.timer("example.latency", "a", "1", "b", "2")
+      .record(42, TimeUnit.NANOSECONDS);
+}
+
+@Test
+public void checkTags() {
+  Registry registry = new DefaultRegistry();
+  doSomething(registry);
+
+  Timer timer = registry.timers()
+      .filter(t -> "example.latency".equals(t.id().name()))
+      .findFirst()
+      .orElseThrow(() -> new AssertionError("timer not registered"));
+  Assert.assertEquals("1", Utils.getTagValue(timer.id(), "a"));
+  Assert.assertEquals("2", Utils.getTagValue(timer.id(), "b"));
+  Assert.assertEquals(1L, timer.count());
+}
+```
+
 ## Spring Test
 
 If using Spring, then you can create a binding for the `DefaultRegistry`, for example:
