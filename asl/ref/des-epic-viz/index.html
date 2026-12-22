@@ -3067,6 +3067,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../consolidate/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    consolidate
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../const/" class="md-nav__link">
         
   
@@ -3075,6 +3103,62 @@
     
   
     const
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    cos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cot/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    cot
   
 
     
@@ -3131,6 +3215,34 @@
     
   
     cq
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../csc/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    csc
   
 
     
@@ -4131,6 +4243,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../pi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    pi
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../pow/" class="md-nav__link">
         
   
@@ -4495,6 +4635,62 @@
   
   
     <li class="md-nav__item">
+      <a href="../sec/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    sec
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sin/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    sin
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../sqrt/" class="md-nav__link">
         
   
@@ -4811,6 +5007,34 @@
     
   
     sum
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../tan/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    tan
   
 
     
@@ -5714,6 +5938,34 @@
     
   
     stack
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../strip-style/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    strip-style
   
 
     
@@ -10592,13 +10844,14 @@
   <h1>des-epic-viz</h1>
 
 <table><tbody><tr>
-<td><strong>Input Stack:</strong><table><tbody><tr><td>noise: Double</td></tr><tr><td>minPercent: Double</td></tr><tr><td>maxPercent: Double</td></tr><tr><td>beta: Double</td></tr><tr><td>alpha: Double</td></tr><tr><td>training: Int</td></tr><tr><td>expr: TimeSeriesExpr</td></tr></tbody></table></td>
+<td><strong>Input Stack:</strong><table><tbody><tr><td>noise: TimeSeriesExpr</td></tr><tr><td>minPercent: Double</td></tr><tr><td>maxPercent: Double</td></tr><tr><td>beta: Double</td></tr><tr><td>alpha: Double</td></tr><tr><td>training: Int</td></tr><tr><td>expr: TimeSeriesExpr</td></tr></tbody></table></td>
 <td style="vertical-align: middle;">&#8680;</td>
-<td><strong>Output Stack:</strong><table><tbody><tr><td>TimeSeriesExpr</td></tr><tr><td>&nbsp;</td></tr><tr><td>&nbsp;</td></tr><tr><td>&nbsp;</td></tr><tr><td>&nbsp;</td></tr><tr><td>&nbsp;</td></tr><tr><td>&nbsp;</td></tr></tbody></table></td>
+<td><strong>Output Stack:</strong><table><tbody><tr><td>StyleExpr</td></tr><tr><td>StyleExpr</td></tr><tr><td>StyleExpr</td></tr><tr><td>StyleExpr</td></tr><tr><td>StyleExpr</td></tr><tr><td>StyleExpr</td></tr><tr><td>&nbsp;</td></tr></tbody></table></td>
 </tr></tbody></table>
 <p>Configure double exponential smoothing for visualization in a manner compatible with legacy
 Epic alert systems. This is a specialized operator for maintaining compatibility with existing
-Epic-based monitoring configurations.</p>
+Epic-based monitoring configurations. It leaves six style expressions on the stack: the signal as
+a vertical span, the input line, and the lower and upper bounds.</p>
 <h2 id="parameters">Parameters<a class="headerlink" href="#parameters" title="Permanent link">&para;</a></h2>
 <ul>
 <li><strong>expr</strong>: The time series expression to apply Epic-compatible DES to</li>

@@ -3167,6 +3167,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../consolidate/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    consolidate
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../const/" class="md-nav__link">
         
   
@@ -3175,6 +3203,62 @@
     
   
     const
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    cos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cot/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    cot
   
 
     
@@ -3231,6 +3315,34 @@
     
   
     cq
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../csc/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    csc
   
 
     
@@ -4231,6 +4343,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../pi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    pi
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../pow/" class="md-nav__link">
         
   
@@ -4595,6 +4735,62 @@
   
   
     <li class="md-nav__item">
+      <a href="../sec/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    sec
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sin/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    sin
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../sqrt/" class="md-nav__link">
         
   
@@ -4911,6 +5107,34 @@
     
   
     sum
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../tan/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    tan
   
 
     
@@ -5725,6 +5949,34 @@
     
   
     stack
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../strip-style/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    strip-style
   
 
     
@@ -10614,9 +10866,9 @@
   <h1>cf-max</h1>
 
 <table><tbody><tr>
-<td><strong>Input Stack:</strong><table><tbody><tr><td>aggr: AggregationFunction</td></tr></tbody></table></td>
+<td><strong>Input Stack:</strong><table><tbody><tr><td>expr: TimeSeriesExpr</td></tr></tbody></table></td>
 <td style="vertical-align: middle;">&#8680;</td>
-<td><strong>Output Stack:</strong><table><tbody><tr><td>AggregationFunction</td></tr></tbody></table></td>
+<td><strong>Output Stack:</strong><table><tbody><tr><td>DataExpr</td></tr></tbody></table></td>
 </tr></tbody></table>
 <p>Force the consolidation function to be maximum when aggregating data points within time intervals.
 This operator overrides the default consolidation behavior to ensure that when multiple data points
@@ -10629,7 +10881,7 @@ consolidation pushdown and is rarely needed or desirable.</p>
 </div>
 <h2 id="parameters">Parameters<a class="headerlink" href="#parameters" title="Permanent link">&para;</a></h2>
 <ul>
-<li><strong>aggr</strong>: The aggregation function to apply maximum consolidation to</li>
+<li><strong>expr</strong>: The time series expression to apply maximum consolidation to</li>
 </ul>
 <h2 id="how-consolidation-works">How Consolidation Works<a class="headerlink" href="#how-consolidation-works" title="Permanent link">&para;</a></h2>
 <p>When the step size for a graph is larger than the reporting interval of the data, multiple
@@ -10650,6 +10902,7 @@ sums is displayed rather than averaging them.</p>
 <li><a href="../cf-min/">:cf-min</a> - Force minimum consolidation</li>
 <li><a href="../cf-avg/">:cf-avg</a> - Force average consolidation</li>
 <li><a href="../cf-sum/">:cf-sum</a> - Force sum consolidation</li>
+<li><a href="../consolidate/">:consolidate</a> - Consolidate an expression to a larger step</li>
 </ul>
 <h2 id="see-also">See Also<a class="headerlink" href="#see-also" title="Permanent link">&para;</a></h2>
 <ul>
