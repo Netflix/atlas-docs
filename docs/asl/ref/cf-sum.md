@@ -1,7 +1,7 @@
 @@@ atlas-signature
-aggr: AggregationFunction
+expr: TimeSeriesExpr
 -->
-AggregationFunction
+DataExpr
 @@@
 
 Force the consolidation function to be sum when aggregating data points within time intervals.
@@ -15,7 +15,7 @@ like averaging or taking the maximum.
 
 ## Parameters
 
-* **aggr**: The aggregation function to apply sum consolidation to
+* **expr**: The time series expression to apply sum consolidation to
 
 ## How Consolidation Works
 
@@ -42,6 +42,7 @@ together rather than averaged again.
 * [:cf-min](cf-min.md) - Force minimum consolidation
 * [:cf-max](cf-max.md) - Force maximum consolidation
 * [:cf-avg](cf-avg.md) - Force average consolidation
+* [:consolidate](consolidate.md) - Consolidate an expression to a larger step
 
 ## See Also
 

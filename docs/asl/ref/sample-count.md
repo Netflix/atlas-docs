@@ -10,11 +10,15 @@ Compute the approximate rate of samples that fall within a specified range for t
 distribution summary metrics. This operator analyzes the distribution of recorded samples
 to estimate how many measurements per unit time fall between the minimum and maximum values.
 
+!!! info
+    **Shorthand**: With only a query, `q:Query -- TimeSeriesExpr`, the word is a macro for
+    `0,Infinity,:sample-count` and counts all samples. For example, `name,requestLatency,:eq,:sample-count`.
+
 ## Parameters
 
 * **query**: Query for timer or distribution summary metrics with histogram data
-* **min**: Lower bound of the range (inclusive)
-* **max**: Upper bound of the range (exclusive)
+* **min**: Lower bound of the range (inclusive, at the resolution of the histogram buckets)
+* **max**: Upper bound of the range (inclusive, at the resolution of the histogram buckets)
 
 ## Units
 

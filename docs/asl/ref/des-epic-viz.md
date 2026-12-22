@@ -1,5 +1,5 @@
 @@@ atlas-signature
-noise: Double
+noise: TimeSeriesExpr
 minPercent: Double
 maxPercent: Double
 beta: Double
@@ -7,12 +7,18 @@ alpha: Double
 training: Int
 expr: TimeSeriesExpr
 -->
-TimeSeriesExpr
+StyleExpr
+StyleExpr
+StyleExpr
+StyleExpr
+StyleExpr
+StyleExpr
 @@@
 
 Configure double exponential smoothing for visualization in a manner compatible with legacy
 Epic alert systems. This is a specialized operator for maintaining compatibility with existing
-Epic-based monitoring configurations.
+Epic-based monitoring configurations. It leaves six style expressions on the stack: the signal as
+a vertical span, the input line, and the lower and upper bounds.
 
 ## Parameters
 
