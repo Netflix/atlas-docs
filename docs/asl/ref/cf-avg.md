@@ -1,7 +1,7 @@
 @@@ atlas-signature
-aggr: AggregationFunction
+expr: TimeSeriesExpr
 -->
-AggregationFunction
+DataExpr
 @@@
 
 Force the consolidation function to be average when aggregating data points within time intervals.
@@ -15,7 +15,7 @@ or taking the maximum.
 
 ## Parameters
 
-* **aggr**: The aggregation function to apply average consolidation to
+* **expr**: The time series expression to apply average consolidation to
 
 ## How Consolidation Works
 
@@ -28,20 +28,21 @@ how these points are combined:
 
 ## Examples
 
-Force average consolidation for a sum aggregation:
+Force average consolidation for a max aggregation:
 
 ```asl
 name,requests,:eq,:max,:cf-avg
 ```
 
-This ensures that when multiple sum values exist within a time interval, the average of those
-sums is displayed rather than summing them up.
+This ensures that when multiple max values exist within a time interval, the average of those
+maximums is displayed rather than the maximum.
 
 ## Related Operations
 
 * [:cf-min](cf-min.md) - Force minimum consolidation
 * [:cf-max](cf-max.md) - Force maximum consolidation
 * [:cf-sum](cf-sum.md) - Force sum consolidation
+* [:consolidate](consolidate.md) - Consolidate an expression to a larger step
 
 ## See Also
 

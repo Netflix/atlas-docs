@@ -1,5 +1,5 @@
 @@@ atlas-signature
-noise: Double
+noise: TimeSeriesExpr
 minPercent: Double
 maxPercent: Double
 beta: Double

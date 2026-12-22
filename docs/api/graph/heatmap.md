@@ -12,8 +12,8 @@ metrics to analyze the entire measurement range.
 **Note** Using the [log linear](axis-scale.md#log-linear) scale will help to highlight clustered regions of measurements
 via `&scale=log-linear`. The example also uses data not available in the demo Atlas instance.
 
-@@@ atlas-uri { hilite=:percentile-heatmap }
-/api/v1/graph?e=2012-01-01T00:00&no_legend=1&q=name,requestLatency,:eq,:percentile-heatmap,&scale=log-linear
+@@@ atlas-uri { hilite=:percentiles-heatmap }
+/api/v1/graph?e=2012-01-01T00:00&no_legend=1&q=name,requestLatency,:eq,:percentiles-heatmap&scale=log-linear
 @@@
 
 ![ptile-heatmap](../../images/heatmap_timer2_log_linear.png)
